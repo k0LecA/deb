@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/deb/</loc>
+    <loc>https://k0LecA.github.io/deb/</loc>
     <lastmod>2026-12-07T15:10:36+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/deb/posts/</loc>
+    <loc>https://k0LecA.github.io/deb/posts/</loc>
     <lastmod>2026-12-07T15:10:36+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/deb/posts/puslapis/</loc>
+    <loc>https://k0LecA.github.io/deb/posts/puslapis/</loc>
     <lastmod>2026-12-07T15:10:36+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/deb/categories/</loc>
+    <loc>https://k0LecA.github.io/deb/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/deb/kontaktai/</loc>
+    <loc>https://k0LecA.github.io/deb/kontaktai/</loc>
   </url><url>
-    <loc>http://localhost:1313/deb/tags/</loc>
+    <loc>https://k0LecA.github.io/deb/tags/</loc>
   </url>
 </urlset>

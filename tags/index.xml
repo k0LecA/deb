@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tags on Pakeistas title</title>
-    <link>http://localhost:1313/deb/tags/</link>
+    <link>https://k0LecA.github.io/deb/tags/</link>
     <description>Recent content in Tags on Pakeistas title</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="http://localhost:1313/deb/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://k0LecA.github.io/deb/tags/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
